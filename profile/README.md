@@ -4,6 +4,8 @@
 
 **[Try the live demo on testnet →](https://docspecialcare-web.vercel.app)** (demo personas, no wallet needed, or connect Freighter)
 
+![A 45-second walkthrough of the live demo](https://github.com/docspecialcare/docspecialcare-web/raw/main/docs/demo.gif)
+
 | Repo | What it is | |
 | --- | --- | --- |
 | [docspecialcare-contracts](https://github.com/docspecialcare/docspecialcare-contracts) | Soroban contract: consult-fee escrow, referrals, lab orders, single-use prescriptions, record access lists | Rust |

@@ -16,7 +16,7 @@
     └── encrypts with the SDK ──▶ ciphertext store (records, chat), gated by the contract's access lists
 ```
 
-**What stays off-chain:** all medical content. The chain holds only ids, hashes, payments and who may read what.
+**What stays off-chain:** all medical content. The chain holds only ids, hashes, payments and who may read what. Read the [design and threat model](https://github.com/docspecialcare/docspecialcare-sdk/blob/main/docs/design.md).
 
 ## Contributing
 
